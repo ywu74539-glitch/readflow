@@ -1,0 +1,19 @@
+{
+  "name": "ReadFlow 英文精读",
+  "short_name": "ReadFlow",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f6f2",
+  "theme_color": "#f7f6f2",
+  "description": "在英文原著语境中学习单词、短语和语法。",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
